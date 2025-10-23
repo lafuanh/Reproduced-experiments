@@ -1,0 +1,238 @@
+default_settings: null
+behaviors:
+  RVOLabel:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 1024
+      buffer_size: 204800
+      learning_rate: 0.0003
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 2
+      vis_encode_type: simple
+      memory: null
+      goal_conditioning_type: hyper
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+        network_settings:
+          normalize: false
+          hidden_units: 128
+          num_layers: 2
+          vis_encode_type: simple
+          memory: null
+          goal_conditioning_type: hyper
+    init_path: null
+    keep_checkpoints: 5
+    checkpoint_interval: 500000
+    max_steps: 20000000
+    time_horizon: 150
+    summary_freq: 10000
+    threaded: true
+    self_play: null
+    behavioral_cloning: null
+env_settings:
+  env_path: /home/cc/ml-agents-workspace/21thBuild/10Revision_NBAnobrain.x86_64
+  env_args: null
+  base_port: 5005
+  num_envs: 8
+  seed: -1
+engine_settings:
+  width: 84
+  height: 84
+  quality_level: 5
+  time_scale: 30.0
+  target_frame_rate: -1
+  capture_frame_rate: 60
+  no_graphics: true
+environment_parameters:
+  moveUnit:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4473
+          value: 3.0
+      name: moveUnit
+      completion_criteria: null
+  maxLabelSpeed:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4474
+          value: 4.0
+      name: maxLabelSpeed
+      completion_criteria: null
+  xzDistThres:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4475
+          value: 1.0
+      name: xzDistThres
+      completion_criteria: null
+  moveSmooth:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4476
+          value: 0.005
+      name: moveSmooth
+      completion_criteria: null
+  rew_z:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4477
+          value: -0.00025
+      name: rew_z
+      completion_criteria: null
+  rew_x:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4478
+          value: -0.00025
+      name: rew_x
+      completion_criteria: null
+  rew_occlude:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4479
+          value: -0.1
+      name: rew_occlude
+      completion_criteria: null
+  rew_interse:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4480
+          value: -0.1
+      name: rew_interse
+      completion_criteria: null
+  rew_dist:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4481
+          value: -0.01
+      name: rew_dist
+      completion_criteria: null
+  DecisionPeriod:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4482
+          value: 5
+      name: DecisionPeriod
+      completion_criteria: null
+  ob_w:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4483
+          value: 0
+      name: ob_w
+      completion_criteria: null
+  small:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4484
+          value: 0
+      name: small
+      completion_criteria: null
+  num_agents:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4485
+          value: 2
+      name: Lesson0
+      completion_criteria:
+        behavior: RVOLabel
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: true
+        threshold: -20.0
+        require_reset: false
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4486
+          value: 4
+      name: Lesson1
+      completion_criteria:
+        behavior: RVOLabel
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: true
+        threshold: -15.0
+        require_reset: false
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4487
+          value: 6
+      name: Lesson2
+      completion_criteria:
+        behavior: RVOLabel
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: true
+        threshold: -10.0
+        require_reset: false
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4488
+          value: 8
+      name: Lesson3
+      completion_criteria:
+        behavior: RVOLabel
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: true
+        threshold: -8.0
+        require_reset: false
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 4489
+          value: 10
+      name: Lesson4
+      completion_criteria:
+        behavior: RVOLabel
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: true
+        threshold: -6.0
+        require_reset: false
+checkpoint_settings:
+  run_id: NBAlabel_placement_trainingXII_LONG
+  initialize_from: null
+  load_model: false
+  resume: false
+  force: true
+  train_model: false
+  inference: false
+  results_dir: results
+torch_settings:
+  device: cuda
+debug: false

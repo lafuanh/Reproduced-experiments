@@ -1,0 +1,104 @@
+{
+    "moveUnit": {
+        "lesson_num": 0
+    },
+    "maxLabelSpeed": {
+        "lesson_num": 0
+    },
+    "xzDistThres": {
+        "lesson_num": 0
+    },
+    "moveSmooth": {
+        "lesson_num": 0
+    },
+    "rew_z": {
+        "lesson_num": 0
+    },
+    "rew_x": {
+        "lesson_num": 0
+    },
+    "rew_occlude": {
+        "lesson_num": 0
+    },
+    "rew_interse": {
+        "lesson_num": 0
+    },
+    "rew_dist": {
+        "lesson_num": 0
+    },
+    "DecisionPeriod": {
+        "lesson_num": 0
+    },
+    "ob_w": {
+        "lesson_num": 0
+    },
+    "small": {
+        "lesson_num": 0
+    },
+    "num_agents": {
+        "lesson_num": 4
+    },
+    "RVOLabel": {
+        "checkpoints": [
+            {
+                "steps": 18499850,
+                "file_path": "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-18499850.onnx",
+                "reward": -4.013856398456953,
+                "creation_time": 1761056169.7858152,
+                "auxillary_file_paths": [
+                    "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-18499850.pt"
+                ]
+            },
+            {
+                "steps": 18999919,
+                "file_path": "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-18999919.onnx",
+                "reward": -3.412814397056533,
+                "creation_time": 1761056511.8863745,
+                "auxillary_file_paths": [
+                    "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-18999919.pt"
+                ]
+            },
+            {
+                "steps": 19499977,
+                "file_path": "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-19499977.onnx",
+                "reward": -5.310714415874944,
+                "creation_time": 1761056808.561933,
+                "auxillary_file_paths": [
+                    "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-19499977.pt"
+                ]
+            },
+            {
+                "steps": 19999985,
+                "file_path": "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-19999985.onnx",
+                "reward": -6.364375778345217,
+                "creation_time": 1761057152.7316432,
+                "auxillary_file_paths": [
+                    "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-19999985.pt"
+                ]
+            },
+            {
+                "steps": 20001627,
+                "file_path": "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-20001627.onnx",
+                "reward": -6.1558616841185385,
+                "creation_time": 1761057153.5120053,
+                "auxillary_file_paths": [
+                    "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-20001627.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 20001627,
+            "file_path": "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel.onnx",
+            "reward": -6.1558616841185385,
+            "creation_time": 1761057153.5120053,
+            "auxillary_file_paths": [
+                "results/23STUREVlabel_placement_trainingXII_LONG/RVOLabel/RVOLabel-20001627.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.26.0",
+        "torch_version": "1.8.1+cu102"
+    }
+}
